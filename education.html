@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"/>
+    <title>教育经历 | My Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",Arial,sans-serif}
+        body{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;color:#333}
+        .container{max-width:1000px;margin:0 auto;padding:40px 20px}
+        .back-btn{display:inline-block;background:#fff;color:#667eea;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 4px 15px rgba(0,0,0,.2);transition:.3s;margin-bottom:30px}
+        .back-btn:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+        .card{background:#fff;border-radius:15px;padding:30px 40px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+        h1{text-align:center;margin-bottom:30px;font-size:36px;color:#667eea}
+        .timeline{position:relative;padding-left:30px;border-left:3px solid #667eea}
+        .timeline-item{margin-bottom:30px;position:relative}
+        .timeline-item::before{content:"";position:absolute;left:-40px;top:5px;width:15px;height:15px;border-radius:50%;background:#667eea;border:3px solid #fff}
+        .timeline-item h2{margin-bottom:8px;font-size:24px}
+        .timeline-item .date{color:#888;font-size:14px;margin-bottom:10px}
+        .timeline-item p{line-height:1.6;color:#555}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> 返回主页</a>
+        <div class="card">
+            <h1><i class="fas fa-graduation-cap"></i> 教育经历</h1>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h2>本科 · XXX工程</h2>
+                    <div class="date">20xx.xx – 20xx.xx</div>
+                    <p>XX大学 XX学院</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

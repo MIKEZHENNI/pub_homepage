@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 60px 0;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        .nav-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .nav-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .nav-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .nav-card i {
+            font-size: 48px;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .nav-card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .social-section {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .social-section h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .social-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.3s ease;
+        }
+
+        .social-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .social-btn i {
+            font-size: 36px;
+            margin-bottom: 5px;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: white;
+        }
+
+        .wechat { background: #07C160; }
+        .qq { background: #12B7F5; }
+        .github { background: #333; }
+        .instagram { background: linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%); }
+        .gmail { background: #EA4335; }
+        .netease { background: #CC0000; }
+        .csdn { background: #E60012; }
+        .douyin { background: #000000; }
+        .xiaohongshu { background: #FF2442; }
+        .feishu { background: #3370FF; }
+
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 36px;
+            }
+            
+            .nav-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .social-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>欢迎来到我的个人主页</h1>
+            <p>探索我的故事与成就</p>
+        </div>
+
+        <div class="nav-section">
+            <div class="nav-card" onclick="window.location.href='education.html'">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>教育经历</h3>
+                <p>查看我的学习历程</p>
+            </div>
+
+            <div class="nav-card" onclick="window.location.href='competition.html'">
+                <i class="fas fa-trophy"></i>
+                <h3>比赛经历</h3>
+                <p>我的竞赛成果展示</p>
+            </div>
+
+            <div class="nav-card" onclick="window.location.href='research.html'">
+                <i class="fas fa-microscope"></i>
+                <h3>科研经历</h3>
+                <p>科研探索与发现</p>
+            </div>
+
+            <div class="nav-card" onclick="window.location.href='projects.html'">
+                <i class="fas fa-project-diagram"></i>
+                <h3>项目经历</h3>
+                <p>实战项目集锦</p>
+            </div>
+        </div>
+
+        <div class="social-section">
+            <h2>联系方式</h2>
+            <div class="social-grid">
+
+
+                <a href="javascript:void(0)" class="social-btn"  onclick="alert('微信号：')">
+                    <i class="fab fa-weixin wechat"></i>
+                    <span>微信</span>
+                </a>
+                <a href="javascript:void(0)" class="social-btn" onclick="alert('QQ号：')">
+                    <i class="fab fa-qq qq"></i>
+                    <span>QQ</span>
+                </a>
+                <a href="https://" target="_blank" class="social-btn">
+                    <i class="fab fa-github github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://" target="_blank" class="social-btn">
+                    <i class="fab fa-instagram instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="javascript:void(0)" class="social-btn" onclick="alert('Gmail：')">
+                    <i class="fab fa-google gmail"></i>
+                    <span>Gmail</span>
+                </a>
+                <a href="javascript:void(0)" class="social-btn" onclick="alert('网易邮箱：')">
+                    <i class="fas fa-envelope netease"></i>
+                    <span>网易邮箱</span>
+                </a>
+                <a href="https://" target="_blank" class="social-btn">
+                    <i class="fas fa-blog csdn"></i>
+                    <span>CSDN</span>
+                </a>
+                <a href="javascript:void(0)" class="social-btn" onclick="alert('抖音号：')">
+                    <i class="fas fa-music douyin"></i>
+                    <span>抖音</span>
+                </a>
+                <a href="https://" target="_blank" class="social-btn">
+                    <i class="fas fa-heart xiaohongshu"></i>
+                    <span>小红书</span>
+                </a>
+                <a href="https://" target="_blank" class="social-btn">
+                    <i class="fas fa-paper-plane feishu"></i>
+                    <span>飞书</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            
+        </div>
+    </div>
+
+    <script>
+        // 平滑滚动效果
+        document.querySelectorAll('.nav-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = this.getAttribute('onclick').split("'")[1];
+                const section = document.querySelector(target);
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // 添加鼠标跟随效果
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.nav-card');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const cardX = rect.left + rect.width / 2;
+                const cardY = rect.top + rect.height / 2;
+                const angleX = (e.clientX - cardX) / 30;
+                const angleY = (e.clientY - cardY) / 30;
+                
+                card.style.transform = `perspective(1000px) rotateX(${angleY}deg) rotateY(${angleX}deg)`;
+            });
+        });
+
+        document.addEventListener('mouseleave', () => {
+            document.querySelectorAll('.nav-card').forEach(card => {
+                card.style.transform = '';
+            });
+        });
+    </script>
+</body>
+</html>
